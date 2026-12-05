@@ -1,0 +1,10 @@
+python   : 3.13.18
+platform : Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39
+processor: x86_64
+repeat   : 5
+layout   : uniform
+SA params: {'iters_per_city': 2000, 'seed': 0}
+code lines (빈 줄·주석 제외):
+  brute_force.py             22
+  nn_two_opt.py              65
+  simulated_annealing.py     67
